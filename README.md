@@ -4,6 +4,8 @@
 
 # Euler MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-eulercapital-euler-mcp-eeb3fba4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-eulercapital-euler-mcp-eeb3fba4)
+
 Financials, KPIs, peer benchmarks, growth outlook, and valuation for public SaaS companies — inside Claude, ChatGPT, Cursor, or any AI assistant that supports the [Model Context Protocol (MCP)](https://modelcontextprotocol.io).
 
 The assistant writes the answer; Euler gives it the numbers from company filings, so it doesn't have to guess them.
