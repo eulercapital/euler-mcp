@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "capital.euler/euler",
+  "title": "Euler",
+  "description": "Financials, KPIs, peer benchmarks, growth outlook and valuation for public SaaS companies.",
+  "websiteUrl": "https://euler.capital/mcp",
+  "icons": [
+    {
+      "src": "https://euler.capital/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://euler.capital/favicon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.euler.capital/mcp"
+    }
+  ]
+}

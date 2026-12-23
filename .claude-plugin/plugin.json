@@ -1,0 +1,23 @@
+{
+  "name": "euler",
+  "version": "1.0.0",
+  "description": "Financials, KPIs, peer benchmarks, growth outlook and valuation for public SaaS companies.",
+  "author": {
+    "name": "Euler Capital",
+    "url": "https://euler.capital"
+  },
+  "homepage": "https://euler.capital/mcp",
+  "repository": "https://github.com/eulercapital/euler-mcp",
+  "keywords": [
+    "saas",
+    "finance",
+    "financials",
+    "valuation",
+    "investing",
+    "stocks",
+    "benchmarks",
+    "kpis",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}
